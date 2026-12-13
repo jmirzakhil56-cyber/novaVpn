@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA VPN</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #07111f;
+  color: white;
+  padding: 24px;
+}
+header {
+  text-align: center;
+  color: #35e6a0;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+.card {
+  background: #12243a;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 15px 0;
+}
+h2 { text-align: center; }
+.status {
+  text-align: center;
+  color: #35e6a0;
+  font-size: 20px;
+  margin: 20px;
+}
+select, button {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  font-size: 17px;
+  margin-top: 12px;
+}
+select { background: #203751; color: white; }
+button {
+  background: #35e6a0;
+  color: #07111f;
+  font-weight: bold;
+}
+.small {
+  color: #a9bacb;
+  text-align: center;
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+<header>🛡️ NOVA VPN</header>
+<div class="card">
+<h2>🌍 Choose your country</h2>
+<select id="country">
+<option>🇺🇸 USA</option>
+<option>🇩🇪 Germany</option>
+<option>🇯🇵 Japan</option>
+<option>🇫🇷 France</option>
+<option>🇪🇸 Spain</option>
+<option>🇵🇹 Portugal</option>
+<option>🇨🇦 Canada</option>
+</select>
+<div class="status" id="status">NOT CONNECTED</div>
+<button onclick="connect()">CONNECT</button>
+<button onclick="disconnect()" style="background:#263c54;color:white">DISCONNECT</button>
+</div>
+<p class="small">NOVA VPN • FREE PLAN • 7 COUNTRIES</p>
+<p class="small">Demo interface only. No VPN tunnel is active.</p>
+<script>
+function connect() {
+ document.getElementById('status').textContent =
+ 'DEMO: ' + document.getElementById('country').value;
+}
+function disconnect() {
+ document.getElementById('status').textContent = 'NOT CONNECTED';
+}
+</script>
+</body>
+</html>
